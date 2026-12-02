@@ -1,5 +1,5 @@
 # depslib dependency file v1.0
-1792768576 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
+1792843765 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
 	"NirvanaBase.h"
 
 1792768576 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
@@ -1655,7 +1655,7 @@
 
 1765945870 /usr/include/wx-3.2/wx/gtk/dialog.h
 
-1792772180 source:/home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.cpp
+1792808300 source:/home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
@@ -6484,7 +6484,9 @@
 	"NirvanaEngine_Structs.h"
 	"rc_defines.h"
 
-1792717743 /home/n00b/Projects/Nirvana2D/NirvanaEngine_Structs.h
+1793003890 /home/n00b/Projects/Nirvana2D/NirvanaEngine_Structs.h
+	<wx/wx.h>
+	<string>
 	<irrlicht.h>
 	<vector>
 	"rc_defines.h"
@@ -6537,7 +6539,7 @@
 	"NirvanaBase.h"
 	"Nirvana_Project.h"
 
-1792772269 source:/home/n00b/Projects/Nirvana2D/Project_Controls.cpp
+1792845250 source:/home/n00b/Projects/Nirvana2D/Project_Controls.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>

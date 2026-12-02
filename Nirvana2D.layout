@@ -2,79 +2,51 @@
 <CodeBlocks_layout_file>
 	<FileVersion major="1" minor="0" />
 	<ActiveTarget name="Debug" />
-	<File name="NirvanaBase.h" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaEditor_DeleteStage_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="27395" topLine="509" />
+			<Cursor1 position="509" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_NewProject_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaEditor_NewSprite_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="574" topLine="0" />
+			<Cursor1 position="168" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_DeleteStage_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="Nirvana_MapEditor.h" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="388" topLine="1" />
+			<Cursor1 position="1263" topLine="31" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_SetCamera_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="Nirvana_Stage_Undo_Redo.cpp" open="1" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="615" topLine="7" />
+			<Cursor1 position="16413" topLine="81" />
+		</Cursor>
+		<Folding>
+			<Collapse line="15" />
+			<Collapse line="46" />
+			<Collapse line="96" />
+			<Collapse line="140" />
+			<Collapse line="188" />
+			<Collapse line="215" />
+			<Collapse line="243" />
+			<Collapse line="336" />
+			<Collapse line="427" />
+			<Collapse line="573" />
+			<Collapse line="621" />
+			<Collapse line="689" />
+			<Collapse line="737" />
+			<Collapse line="775" />
+			<Collapse line="825" />
+		</Folding>
+	</File>
+	<File name="NirvanaEditor_StageProperties_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="751" topLine="8" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_AddSpriteInstance_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaEditor_NewTileset_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="1058" topLine="15" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_DeleteSprite_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="507" topLine="1" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_NewLayer_Dialog.cpp" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="1334" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="Project_Sprite_Tools.cpp" open="0" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="18132" topLine="500" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_SetCamera_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="459" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_MapEditor.cpp" open="1" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="4305" topLine="141" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_NewSprite_Dialog.cpp" open="0" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="348" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_Project.h" open="1" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="5885" topLine="6" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_SetSpriteSheet_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="825" topLine="9" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_NewTileset_Dialog.cpp" open="0" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="1112" topLine="15" />
-		</Cursor>
-	</File>
-	<File name="Project_Shape_Tools.cpp" open="1" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="7357" topLine="210" />
+			<Cursor1 position="735" topLine="14" />
 		</Cursor>
 	</File>
 	<File name="Project_Tile_Tools.cpp" open="0" top="0" tabpos="18" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -82,19 +54,195 @@
 			<Cursor1 position="758" topLine="27" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEngine_Structs.h" open="1" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaEditor_DeleteSprite_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="9487" topLine="0" />
+			<Cursor1 position="507" topLine="1" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_SpriteLayer_ChangeTilesetWarning_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="Nirvana_Project.cpp" open="1" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="788" topLine="0" />
+			<Cursor1 position="2331" topLine="113" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_NewStage_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaBase.cpp" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="253" topLine="6" />
+			<Cursor1 position="122667" topLine="2303" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewStage_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="654" topLine="8" />
+		</Cursor>
+	</File>
+	<File name="NirvanaBase.h" open="1" top="0" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="14932" topLine="348" />
+		</Cursor>
+	</File>
+	<File name="Nirvana_SpriteAnimation.h" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2354" topLine="62" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_DeleteStage_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="388" topLine="1" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_AddSpriteInstance_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1058" topLine="15" />
+		</Cursor>
+	</File>
+	<File name="gui_freetype_font.cpp" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2928" topLine="75" />
+		</Cursor>
+	</File>
+	<File name="Project_Controls.cpp" open="1" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="122213" topLine="2516" />
+		</Cursor>
+		<Folding>
+			<Collapse line="2159" />
+			<Collapse line="3145" />
+			<Collapse line="3171" />
+			<Collapse line="3236" />
+			<Collapse line="3523" />
+			<Collapse line="3570" />
+			<Collapse line="3622" />
+		</Folding>
+	</File>
+	<File name="NirvanaEditor_DeleteSprite_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="534" topLine="1" />
+		</Cursor>
+	</File>
+	<File name="rc_gfx_core.h" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1279" topLine="51" />
+		</Cursor>
+	</File>
+	<File name="wxIrrlicht.cpp" open="1" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="1" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5419" topLine="189" />
+		</Cursor>
+		<Folding>
+			<Collapse line="333" />
+			<Collapse line="345" />
+			<Collapse line="482" />
+			<Collapse line="498" />
+			<Collapse line="506" />
+			<Collapse line="545" />
+			<Collapse line="573" />
+			<Collapse line="621" />
+			<Collapse line="683" />
+			<Collapse line="713" />
+			<Collapse line="736" />
+			<Collapse line="829" />
+			<Collapse line="917" />
+			<Collapse line="4555" />
+			<Collapse line="4820" />
+			<Collapse line="5040" />
+			<Collapse line="5047" />
+			<Collapse line="5076" />
+			<Collapse line="5221" />
+			<Collapse line="5371" />
+			<Collapse line="5489" />
+			<Collapse line="5709" />
+			<Collapse line="6288" />
+			<Collapse line="6565" />
+			<Collapse line="7055" />
+			<Collapse line="7310" />
+			<Collapse line="7755" />
+			<Collapse line="7808" />
+			<Collapse line="7885" />
+			<Collapse line="7965" />
+			<Collapse line="8117" />
+			<Collapse line="8211" />
+			<Collapse line="8328" />
+			<Collapse line="8989" />
+			<Collapse line="8996" />
+			<Collapse line="9095" />
+			<Collapse line="9189" />
+			<Collapse line="9304" />
+			<Collapse line="9503" />
+			<Collapse line="9688" />
+			<Collapse line="9864" />
+			<Collapse line="9873" />
+			<Collapse line="10046" />
+			<Collapse line="10156" />
+			<Collapse line="10261" />
+			<Collapse line="10304" />
+			<Collapse line="10367" />
+			<Collapse line="10532" />
+			<Collapse line="10780" />
+			<Collapse line="10841" />
+			<Collapse line="10893" />
+			<Collapse line="10916" />
+			<Collapse line="15227" />
+			<Collapse line="16524" />
+			<Collapse line="16600" />
+			<Collapse line="16755" />
+			<Collapse line="16776" />
+		</Folding>
+	</File>
+	<File name="NirvanaEditor_SetCamera_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="459" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewProject_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="574" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_MainFrame.cpp" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="16901" topLine="348" />
+		</Cursor>
+		<Folding>
+			<Collapse line="183" />
+		</Folding>
+	</File>
+	<File name="NirvanaEditor_SetSpriteSheet_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="259" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewTileset_Dialog.cpp" open="0" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1112" topLine="15" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_SpriteLayer_SelectTileset_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="292" topLine="12" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_StageProperties_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="533" topLine="9" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewLayer_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="190" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_AddSpriteInstance_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="743" topLine="9" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_SpriteLayer_SelectTileset_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="813" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_SetSpriteSheet_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="825" topLine="9" />
 		</Cursor>
 	</File>
 	<File name="rc_gfx.h" open="0" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -102,14 +250,74 @@
 			<Cursor1 position="15890" topLine="585" />
 		</Cursor>
 	</File>
-	<File name="NirvanaBase.cpp" open="1" top="0" tabpos="2" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="Nirvana2DApp.cpp" open="0" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="36817" topLine="833" />
+			<Cursor1 position="471" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_StageProperties_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="Nirvana_Project.h" open="1" top="0" tabpos="9" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="751" topLine="8" />
+			<Cursor1 position="5885" topLine="6" />
+		</Cursor>
+	</File>
+	<File name="Project_Sprite_Tools.cpp" open="0" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="18132" topLine="500" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewProject_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="550" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewLayer_Dialog.cpp" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="1334" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_SetCamera_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="615" topLine="7" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewStage_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="253" topLine="6" />
+		</Cursor>
+	</File>
+	<File name="wxIrrlicht.h" open="1" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="16224" topLine="386" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_NewSprite_Dialog.cpp" open="0" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="348" topLine="0" />
+		</Cursor>
+	</File>
+	<File name="NirvanaEditor_MainFrame.h" open="1" top="0" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="3522" topLine="114" />
+		</Cursor>
+	</File>
+	<File name="Nirvana_TileAnimation.cpp" open="1" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="15347" topLine="396" />
+		</Cursor>
+	</File>
+	<File name="Project_Shape_Tools.cpp" open="1" top="0" tabpos="14" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="7357" topLine="210" />
+		</Cursor>
+	</File>
+	<File name="Nirvana_MapEditor.cpp" open="1" top="0" tabpos="12" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="5753" topLine="217" />
+		</Cursor>
+	</File>
+	<File name="rc_defines.h" open="1" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="2667" topLine="75" />
 		</Cursor>
 	</File>
 	<File name="Nirvana_SpriteAnimation.cpp" open="1" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
@@ -121,197 +329,14 @@
 			<Collapse line="177" />
 		</Folding>
 	</File>
-	<File name="NirvanaEditor_NewTileset_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaEngine_Structs.h" open="1" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="735" topLine="14" />
+			<Cursor1 position="101" topLine="0" />
 		</Cursor>
 	</File>
-	<File name="NirvanaEditor_MainFrame.h" open="1" top="1" tabpos="3" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+	<File name="NirvanaEditor_SpriteLayer_ChangeTilesetWarning_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
 		<Cursor>
-			<Cursor1 position="4008" topLine="129" />
-		</Cursor>
-	</File>
-	<File name="Project_Controls.cpp" open="1" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="160819" topLine="3374" />
-		</Cursor>
-		<Folding>
-			<Collapse line="2149" />
-			<Collapse line="3132" />
-			<Collapse line="3158" />
-			<Collapse line="3223" />
-			<Collapse line="3510" />
-			<Collapse line="3557" />
-			<Collapse line="3609" />
-		</Folding>
-	</File>
-	<File name="rc_gfx_core.h" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="1279" topLine="51" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_Stage_Undo_Redo.cpp" open="1" top="0" tabpos="11" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="25787" topLine="219" />
-		</Cursor>
-		<Folding>
-			<Collapse line="15" />
-			<Collapse line="46" />
-			<Collapse line="243" />
-			<Collapse line="336" />
-			<Collapse line="427" />
-			<Collapse line="505" />
-			<Collapse line="573" />
-			<Collapse line="621" />
-			<Collapse line="689" />
-			<Collapse line="737" />
-			<Collapse line="775" />
-		</Folding>
-	</File>
-	<File name="NirvanaEditor_DeleteStage_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="509" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_SpriteLayer_SelectTileset_Dialog.cpp" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="813" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_DeleteSprite_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="534" topLine="1" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_MainFrame.cpp" open="1" top="0" tabpos="4" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="13841" topLine="256" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_NewStage_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="654" topLine="8" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_MapEditor.h" open="0" top="0" tabpos="13" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="1263" topLine="31" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_NewProject_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="550" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="wxIrrlicht.cpp" open="1" top="0" tabpos="6" split="0" active="1" splitpos="0" zoom_1="1" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="375449" topLine="7846" />
-		</Cursor>
-		<Folding>
-			<Collapse line="331" />
-			<Collapse line="343" />
-			<Collapse line="480" />
-			<Collapse line="496" />
-			<Collapse line="504" />
-			<Collapse line="543" />
-			<Collapse line="571" />
-			<Collapse line="619" />
-			<Collapse line="681" />
-			<Collapse line="711" />
-			<Collapse line="734" />
-			<Collapse line="827" />
-			<Collapse line="915" />
-			<Collapse line="6563" />
-			<Collapse line="7053" />
-			<Collapse line="7308" />
-			<Collapse line="7753" />
-			<Collapse line="7806" />
-			<Collapse line="7883" />
-			<Collapse line="7963" />
-			<Collapse line="8115" />
-			<Collapse line="8209" />
-			<Collapse line="9060" />
-			<Collapse line="9154" />
-			<Collapse line="9419" />
-			<Collapse line="9552" />
-			<Collapse line="9675" />
-			<Collapse line="9684" />
-			<Collapse line="10115" />
-			<Collapse line="10178" />
-			<Collapse line="10343" />
-			<Collapse line="10652" />
-			<Collapse line="10704" />
-			<Collapse line="10727" />
-			<Collapse line="15038" />
-			<Collapse line="16335" />
-			<Collapse line="16411" />
-			<Collapse line="16566" />
-			<Collapse line="16587" />
-		</Folding>
-	</File>
-	<File name="NirvanaEditor_NewLayer_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="190" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="rc_defines.h" open="1" top="0" tabpos="10" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="2667" topLine="75" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_SetSpriteSheet_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="259" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="Nirvana2DApp.cpp" open="0" top="0" tabpos="21" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="471" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_TileAnimation.cpp" open="1" top="0" tabpos="16" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="15347" topLine="411" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_AddSpriteInstance_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="743" topLine="9" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_NewSprite_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="168" topLine="0" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_Project.cpp" open="1" top="0" tabpos="7" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="40656" topLine="1466" />
-		</Cursor>
-	</File>
-	<File name="wxIrrlicht.h" open="1" top="0" tabpos="5" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="1984" topLine="58" />
-		</Cursor>
-	</File>
-	<File name="Nirvana_SpriteAnimation.h" open="0" top="0" tabpos="8" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="2354" topLine="62" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_StageProperties_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="533" topLine="9" />
-		</Cursor>
-	</File>
-	<File name="gui_freetype_font.cpp" open="0" top="0" tabpos="15" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="2928" topLine="75" />
-		</Cursor>
-	</File>
-	<File name="NirvanaEditor_SpriteLayer_SelectTileset_Dialog.h" open="0" top="0" tabpos="0" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
-		<Cursor>
-			<Cursor1 position="292" topLine="12" />
+			<Cursor1 position="788" topLine="0" />
 		</Cursor>
 	</File>
 </CodeBlocks_layout_file>
