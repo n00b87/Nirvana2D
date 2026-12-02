@@ -1,8 +1,8 @@
 # depslib dependency file v1.0
-1792843765 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
+1796194627 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
 	"NirvanaBase.h"
 
-1792768576 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
+1796194627 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
 	<wx/artprov.h>
 	<wx/xrc/xmlres.h>
 	<wx/intl.h>
@@ -1607,7 +1607,7 @@
 
 1765945870 /usr/include/wx-3.2/wx/gtk/toolbar.h
 
-1792771574 /home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.h
+1796194733 /home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.h
 	"NirvanaBase.h"
 	"wxIrrlicht.h"
 	"Nirvana_SpriteAnimation.h"
@@ -6869,4 +6869,10 @@
 
 1792568228 source:/home/n00b/Projects/Nirvana2D/Nirvana_Stage_Undo_Redo.cpp
 	"NirvanaEditor_MainFrame.h"
+
+1793003790 source:/home/n00b/Projects/Nirvana2D/stage_action.cpp
+	"NirvanaEngine_Structs.h"
+	<irrlicht.h>
+	<vector>
+	"rc_defines.h"
 

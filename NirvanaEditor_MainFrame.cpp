@@ -517,6 +517,11 @@ void NirvanaEditor_MainFrame::OnRecentProject( wxCommandEvent& event )
     }
 }
 
+void NirvanaEditor_MainFrame::OnAbout( wxCommandEvent& event )
+{
+    wxMessageBox(_("Nirvana2D \nVersion: 4.13"));
+}
+
 void NirvanaEditor_MainFrame::setSharedControl()
 {
     for(int a = 0; a < editor_controls.size(); a++)

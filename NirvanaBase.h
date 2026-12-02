@@ -538,6 +538,7 @@ class Nirvana_MainFrame : public wxFrame
 		virtual void OnNirvanaClose( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnStageUndo( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnStageRedo( wxCommandEvent& event ) { event.Skip(); }
+		virtual void OnAbout( wxCommandEvent& event ) { event.Skip(); }
 
 
 	public:

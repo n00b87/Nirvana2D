@@ -151,6 +151,8 @@ class NirvanaEditor_MainFrame : public Nirvana_MainFrame
 		void OnStageUndo( wxCommandEvent& event );
 		void OnStageRedo( wxCommandEvent& event );
 
+		void OnAbout( wxCommandEvent& event );
+
 		void OnMapSetFree( wxCommandEvent& event );
 		void OnMapSetTiled( wxCommandEvent& event );
 

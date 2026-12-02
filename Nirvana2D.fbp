@@ -7444,7 +7444,7 @@
                                               <object class="auinotebookpage" expanded="true">
                                                 <property name="bitmap"></property>
                                                 <property name="label">Tiles</property>
-                                                <property name="select">0</property>
+                                                <property name="select">1</property>
                                                 <object class="wxPanel" expanded="true">
                                                   <property name="BottomDockable">1</property>
                                                   <property name="LeftDockable">1</property>
@@ -8552,7 +8552,7 @@
                                               <object class="auinotebookpage" expanded="true">
                                                 <property name="bitmap"></property>
                                                 <property name="label">Sprites</property>
-                                                <property name="select">1</property>
+                                                <property name="select">0</property>
                                                 <object class="wxPanel" expanded="true">
                                                   <property name="BottomDockable">1</property>
                                                   <property name="LeftDockable">1</property>
@@ -18583,6 +18583,7 @@
             <property name="permission">none</property>
             <property name="shortcut">F1</property>
             <property name="unchecked_bitmap"></property>
+            <event name="OnMenuSelection">OnAbout</event>
           </object>
         </object>
       </object>
