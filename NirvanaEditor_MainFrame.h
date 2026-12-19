@@ -141,6 +141,8 @@ class NirvanaEditor_MainFrame : public Nirvana_MainFrame
 
 		void OnNirvanaClose( wxCloseEvent& event );
 
+		void OnAbout( wxCommandEvent& event );
+
 		void OnNewProject( wxCommandEvent& event );
 		void OnOpenProject( wxCommandEvent& event );
 		void OnSaveProject( wxCommandEvent& event );

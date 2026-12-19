@@ -1656,7 +1656,7 @@
 
 1765945870 /usr/include/wx-3.2/wx/gtk/dialog.h
 
-1797577779 source:/home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.cpp
+1797655295 source:/home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
@@ -6540,7 +6540,7 @@
 	"NirvanaBase.h"
 	"Nirvana_Project.h"
 
-1797644955 source:/home/n00b/Projects/Nirvana2D/Project_Controls.cpp
+1797655150 source:/home/n00b/Projects/Nirvana2D/Project_Controls.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
