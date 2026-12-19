@@ -481,6 +481,8 @@ struct nirvana_stageAction_sprite
 
     int project_shape_index;
 
+    int project_layer_sprite_index;
+
     int layer_ts_index;
 
     tileSprite_obj t_sprite;
