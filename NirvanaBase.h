@@ -43,6 +43,7 @@
 #include <wx/splitter.h>
 #include <wx/menu.h>
 #include <wx/toolbar.h>
+#include <wx/statusbr.h>
 #include <wx/frame.h>
 #include <wx/dialog.h>
 #include <wx/srchctrl.h>
@@ -393,6 +394,7 @@ class Nirvana_MainFrame : public wxFrame
 		wxToolBarToolBase* m_tool44;
 		wxToolBarToolBase* m_tool45;
 		wxToolBarToolBase* m_generate_tool;
+		wxStatusBar* m_statusBar1;
 
 		// Virtual event handlers, override them in your derived class
 		virtual void OnActivate( wxActivateEvent& event ) { event.Skip(); }
@@ -551,6 +553,7 @@ class Nirvana_MainFrame : public wxFrame
 		virtual void OnNirvanaClose( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnStageUndo( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnStageRedo( wxCommandEvent& event ) { event.Skip(); }
+		virtual void OnAbout( wxCommandEvent& event ) { event.Skip(); }
 
 
 	public:

@@ -384,6 +384,8 @@ void NirvanaEditor_MainFrame::OnNewProject( wxCommandEvent& event )
 		if(!template_tgt_path.Exists())
             wxCopyFile(template_path.GetAbsolutePath(), template_tgt_path.GetAbsolutePath());
 	}
+
+	m_statusBar1->SetStatusText(_("Current Project: ") + project->project_filename_obj.GetAbsolutePath());
 }
 
 
@@ -562,6 +564,8 @@ void NirvanaEditor_MainFrame::OnOpenProject( wxCommandEvent& event )
 	this->SetTitle(wxString(project->project_name) + _(" - Nirvana2D"));
 
 	addRecentProject();
+
+	m_statusBar1->SetStatusText(_("Current Project: ") + project->project_filename_obj.GetAbsolutePath());
 
 	return;
 }

@@ -515,6 +515,9 @@ void NirvanaEditor_MainFrame::OnRecentProject( wxCommandEvent& event )
             break;
         }
     }
+
+    if(project)
+        m_statusBar1->SetStatusText(_("Current Project: ") + project->project_filename_obj.GetAbsolutePath());
 }
 
 void NirvanaEditor_MainFrame::setSharedControl()

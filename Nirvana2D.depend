@@ -1,8 +1,8 @@
 # depslib dependency file v1.0
-1797642487 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
+1797654273 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
 	"NirvanaBase.h"
 
-1797628142 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
+1797654273 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
 	<wx/artprov.h>
 	<wx/xrc/xmlres.h>
 	<wx/intl.h>
@@ -39,6 +39,7 @@
 	<wx/splitter.h>
 	<wx/menu.h>
 	<wx/toolbar.h>
+	<wx/statusbr.h>
 	<wx/frame.h>
 	<wx/dialog.h>
 	<wx/srchctrl.h>
@@ -3202,7 +3203,7 @@
 	"Nirvana_Project.h"
 	"rc_defines.h"
 
-1797577779 source:/home/n00b/Projects/Nirvana2D/wxIrrlicht.cpp
+1797653344 source:/home/n00b/Projects/Nirvana2D/wxIrrlicht.cpp
 	<wx/wx.h>
 	<wx/stdpaths.h>
 	<wx/filename.h>
@@ -6867,7 +6868,7 @@
 1769256592 /usr/include/harfbuzz/hb-script-list.h
 	"hb-common.h"
 
-1797647110 source:/home/n00b/Projects/Nirvana2D/Nirvana_Stage_Undo_Redo.cpp
+1797653344 source:/home/n00b/Projects/Nirvana2D/Nirvana_Stage_Undo_Redo.cpp
 	"NirvanaEditor_MainFrame.h"
 
 1797577779 source:/home/n00b/Projects/Nirvana2D/stage_action.cpp
