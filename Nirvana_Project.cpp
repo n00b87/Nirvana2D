@@ -1354,6 +1354,8 @@ int Nirvana_Project::loadStage(wxString stage_file)
 				n_layer.layer_map.tile_map.texture = NULL;
 				n_layer.layer_map.tile_map.tileset = -1;
 
+				n_layer.gravity.set(0, 0);
+
 				layer_tmap_index = 0;
 
 				for(int obj_index = 1; obj_index < p_cmd[i].dict.size(); obj_index++)
@@ -1451,6 +1453,19 @@ int Nirvana_Project::loadStage(wxString stage_file)
 					else if(p_cmd[i].dict[obj_index].key.compare(_("sprite_shape_data"))==0)
 					{
 						n_layer.spriteShapeDataSetting = ( p_cmd[i].dict[obj_index].val.compare(_("GENERATE"))==0 ? SPRITE_LAYER_SHAPE_DATA_GENERATE : SPRITE_LAYER_SHAPE_DATA_EXPORT_ONLY );
+					}
+					else if(p_cmd[i].dict[obj_index].key.compare(_("gravity"))==0)
+					{
+						std::vector<wxString> args = delimArgs(p_cmd[i].dict[obj_index].val);
+
+						if(args.size() >= 2)
+						{
+							double gravity_x = 0;
+							double gravity_y = 0;
+							args[0].ToDouble(&gravity_x);
+							args[1].ToDouble(&gravity_y);
+							n_layer.gravity.set(gravity_x, gravity_y);
+						}
 					}
 				}
 
@@ -1558,6 +1573,15 @@ int Nirvana_Project::loadStage(wxString stage_file)
 			{
 				Nirvana_Map_Sprite n_sprite;
 				n_sprite.layer_id = layer_index;
+
+				// These properties were not originally part of Nirvana and old projects won't set them
+				// so I am setting them to a default value to prevent them from being some bullshit.
+				n_sprite.solid = false;
+				n_sprite.density = 1.0;
+				n_sprite.friction = 0.2;
+				n_sprite.gravity_scale = 1.0;
+				n_sprite.restitution = 0.0;
+
 				n_sprite.layer_sprite_unique_id = obj_uid_counter;
 				obj_uid_counter++;
 
@@ -1638,6 +1662,34 @@ int Nirvana_Project::loadStage(wxString stage_file)
 					else if(p_cmd[i].dict[obj_index].key.compare(_("visible"))==0)
 					{
 						n_sprite.visible = ( p_cmd[i].dict[obj_index].val.compare(_("TRUE"))==0 ? true : false );
+					}
+					else if(p_cmd[i].dict[obj_index].key.compare(_("solid"))==0)
+					{
+						n_sprite.solid = ( p_cmd[i].dict[obj_index].val.compare(_("TRUE"))==0 ? true : false );
+					}
+					else if(p_cmd[i].dict[obj_index].key.compare(_("density"))==0)
+					{
+						double density = 0;
+						p_cmd[i].dict[obj_index].val.ToDouble(&density);
+						n_sprite.density = density;
+					}
+					else if(p_cmd[i].dict[obj_index].key.compare(_("friction"))==0)
+					{
+						double friction = 0;
+						p_cmd[i].dict[obj_index].val.ToDouble(&friction);
+						n_sprite.friction = friction;
+					}
+					else if(p_cmd[i].dict[obj_index].key.compare(_("gravity_scale"))==0)
+					{
+						double g_scale = 0;
+						p_cmd[i].dict[obj_index].val.ToDouble(&g_scale);
+						n_sprite.gravity_scale = g_scale;
+					}
+					else if(p_cmd[i].dict[obj_index].key.compare(_("restitution"))==0)
+					{
+						double rest = 0;
+						p_cmd[i].dict[obj_index].val.ToDouble(&rest);
+						n_sprite.restitution = rest;
 					}
 				}
 
@@ -2269,6 +2321,12 @@ int Nirvana_Project::addLayerSprite(int stage_index, int layer_index, std::strin
 	layer_sprite.map_sprite_id = -1;
 	layer_sprite.alpha = 255;
 
+	layer_sprite.solid = false;
+	layer_sprite.density = 1.0;
+	layer_sprite.friction = 0.2;
+	layer_sprite.restitution = 0.0;
+	layer_sprite.gravity_scale = 1.0;
+
 	int s_index = stages[stage_index].layers[layer_index].layer_sprites.size();
 	stages[stage_index].layers[layer_index].layer_sprites.push_back(layer_sprite);
 
@@ -2455,6 +2513,28 @@ void Nirvana_Project::setLayerSpriteShapeDataSetting(int stage_index, int layer_
 		return;
 
 	stages[stage_index].layers[layer_index].spriteShapeDataSetting = shapeDataSetting;
+}
+
+void Nirvana_Project::setLayerSpriteGravitySetting(int stage_index, int layer_index, double x, double y)
+{
+    if(stage_index < 0 || stage_index >= stages.size())
+		return;
+
+	if(layer_index < 0 || layer_index >= stages[stage_index].layers.size())
+		return;
+
+	stages[stage_index].layers[layer_index].gravity.set( (irr::f32)x, (irr::f32) y);
+}
+
+irr::core::vector2df Nirvana_Project::getLayerSpriteGravitySetting(int stage_index, int layer_index)
+{
+    if(stage_index < 0 || stage_index >= stages.size())
+		return irr::core::vector2df();
+
+	if(layer_index < 0 || layer_index >= stages[stage_index].layers.size())
+		return irr::core::vector2df();
+
+	return stages[stage_index].layers[layer_index].gravity;
 }
 
 int Nirvana_Project::getLayerSpriteIndex(int stage_index, int layer_index, std::string sprite_name)

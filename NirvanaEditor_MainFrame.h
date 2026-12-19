@@ -193,6 +193,8 @@ class NirvanaEditor_MainFrame : public Nirvana_MainFrame
 		void OnMapEdit_SpriteSortBy( wxCommandEvent& event );
 		void OnMapEdit_SpriteOrderBy( wxCommandEvent& event );
 		void OnMapEdit_SpriteShapeDataSetting( wxCommandEvent& event );
+		void OnMapEdit_SpriteLayerGravityX( wxSpinDoubleEvent& event );
+		void OnMapEdit_SpriteLayerGravityY( wxSpinDoubleEvent& event );
 
 		void OnMapEdit_TileTool_Select( wxCommandEvent& event );
 		void OnMapEdit_TileTool_BoxSelect( wxCommandEvent& event );

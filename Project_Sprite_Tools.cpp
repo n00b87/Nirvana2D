@@ -496,6 +496,12 @@ void NirvanaEditor_MainFrame::reloadSpriteProperties()
 	wxPGProperty * sprite_alpha = m_mapEdit_sprite_propertyGrid->GetProperty(_("alpha"));
 	wxPGProperty * sprite_visible = m_mapEdit_sprite_propertyGrid->GetProperty(_("visible"));
 
+	wxPGProperty * sprite_solid = m_mapEdit_sprite_propertyGrid->GetProperty(_("solid"));
+	wxPGProperty * sprite_density = m_mapEdit_sprite_propertyGrid->GetProperty(_("density"));
+	wxPGProperty * sprite_gscale = m_mapEdit_sprite_propertyGrid->GetProperty(_("gravity_scale"));
+	wxPGProperty * sprite_friction = m_mapEdit_sprite_propertyGrid->GetProperty(_("friction"));
+	wxPGProperty * sprite_rest = m_mapEdit_sprite_propertyGrid->GetProperty(_("restitution"));
+
 
 	sprite_id->SetValue(_(""));
 	sprite_body_type->SetChoiceSelection(0);
@@ -507,6 +513,12 @@ void NirvanaEditor_MainFrame::reloadSpriteProperties()
 	sprite_scale_y->SetValue( 0 );
 	sprite_alpha->SetValueFromInt( 0 );
 	sprite_visible->SetValue( false );
+
+	sprite_solid->SetValue(false);
+	sprite_density->SetValue(0);
+	sprite_gscale->SetValue(0);
+	sprite_friction->SetValue(0);
+	sprite_rest->SetValue(0);
 
 
 	if(!project)
@@ -568,6 +580,12 @@ void NirvanaEditor_MainFrame::reloadSpriteProperties()
 	sprite_scale_y->SetValue( n_sprite.scale.Y );
 	sprite_alpha->SetValueFromInt( (int)n_sprite.alpha );
 	sprite_visible->SetValue( n_sprite.visible );
+
+	sprite_solid->SetValue(n_sprite.solid);
+	sprite_density->SetValue(n_sprite.density);
+	sprite_gscale->SetValue(n_sprite.gravity_scale);
+	sprite_friction->SetValue(n_sprite.friction);
+	sprite_rest->SetValue(n_sprite.restitution);
 }
 
 
@@ -645,6 +663,12 @@ void NirvanaEditor_MainFrame::OnMapEdit_SpritePropertyGridChanged( wxPropertyGri
 	wxPGProperty * sprite_scale_y = m_mapEdit_sprite_propertyGrid->GetProperty(_("scale_y"));
 	wxPGProperty * sprite_alpha = m_mapEdit_sprite_propertyGrid->GetProperty(_("alpha"));
 	wxPGProperty * sprite_visible = m_mapEdit_sprite_propertyGrid->GetProperty(_("visible"));
+
+	wxPGProperty * sprite_solid = m_mapEdit_sprite_propertyGrid->GetProperty(_("solid"));
+	wxPGProperty * sprite_density = m_mapEdit_sprite_propertyGrid->GetProperty(_("density"));
+	wxPGProperty * sprite_gscale = m_mapEdit_sprite_propertyGrid->GetProperty(_("gravity_scale"));
+	wxPGProperty * sprite_friction = m_mapEdit_sprite_propertyGrid->GetProperty(_("friction"));
+	wxPGProperty * sprite_rest = m_mapEdit_sprite_propertyGrid->GetProperty(_("restitution"));
 
 	if(event.GetProperty()->GetName().compare(_("sprite_id"))==0)
 	{
@@ -761,5 +785,25 @@ void NirvanaEditor_MainFrame::OnMapEdit_SpritePropertyGridChanged( wxPropertyGri
 		int map_sprite_id = project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].map_sprite_id;
 		bool visible = project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].visible;
 		map_editor->getMapViewControl()->setSpriteVisible(map_sprite_id, visible);
+	}
+	else if(event.GetProperty()->GetName().compare(_("solid"))==0)
+	{
+		project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].solid = sprite_solid->GetValue().GetBool();
+	}
+	else if(event.GetProperty()->GetName().compare(_("density"))==0)
+	{
+		project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].density = sprite_density->GetValue().GetDouble();
+	}
+	else if(event.GetProperty()->GetName().compare(_("friction"))==0)
+	{
+		project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].friction = sprite_friction->GetValue().GetDouble();
+	}
+	else if(event.GetProperty()->GetName().compare(_("gravity_scale"))==0)
+	{
+		project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].gravity_scale = sprite_gscale->GetValue().GetDouble();
+	}
+	else if(event.GetProperty()->GetName().compare(_("restitution"))==0)
+	{
+		project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].restitution = sprite_rest->GetValue().GetDouble();
 	}
 }

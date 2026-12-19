@@ -1,8 +1,8 @@
 # depslib dependency file v1.0
-1792768576 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
+1797642487 source:/home/n00b/Projects/Nirvana2D/NirvanaBase.cpp
 	"NirvanaBase.h"
 
-1792768576 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
+1797628142 /home/n00b/Projects/Nirvana2D/NirvanaBase.h
 	<wx/artprov.h>
 	<wx/xrc/xmlres.h>
 	<wx/intl.h>
@@ -1607,7 +1607,7 @@
 
 1765945870 /usr/include/wx-3.2/wx/gtk/toolbar.h
 
-1792771574 /home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.h
+1797628173 /home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.h
 	"NirvanaBase.h"
 	"wxIrrlicht.h"
 	"Nirvana_SpriteAnimation.h"
@@ -1655,7 +1655,7 @@
 
 1765945870 /usr/include/wx-3.2/wx/gtk/dialog.h
 
-1792772180 source:/home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.cpp
+1797577779 source:/home/n00b/Projects/Nirvana2D/NirvanaEditor_MainFrame.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
@@ -2846,7 +2846,7 @@
 
 1765945870 /usr/include/wx-3.2/wx/gtk/dirdlg.h
 
-1792771524 /home/n00b/Projects/Nirvana2D/wxIrrlicht.h
+1797577779 /home/n00b/Projects/Nirvana2D/wxIrrlicht.h
 	<windows.h>
 	<irrlicht.h>
 	<wx/wx.h>
@@ -3202,7 +3202,7 @@
 	"Nirvana_Project.h"
 	"rc_defines.h"
 
-1792771710 source:/home/n00b/Projects/Nirvana2D/wxIrrlicht.cpp
+1797577779 source:/home/n00b/Projects/Nirvana2D/wxIrrlicht.cpp
 	<wx/wx.h>
 	<wx/stdpaths.h>
 	<wx/filename.h>
@@ -4504,7 +4504,7 @@
 	<pango/pango-features.h>
 	<glib.h>
 
-1768315938 /usr/include/pango-1.0/pango/pango-features.h
+1796921193 /usr/include/pango-1.0/pango/pango-features.h
 
 1769256592 /usr/include/harfbuzz/hb.h
 	"hb-blob.h"
@@ -4668,7 +4668,7 @@
 	<pango/pango-item.h>
 	<pango/pango-break.h>
 
-1768315938 /usr/include/pango-1.0/pango/pango-enum-types.h
+1796921193 /usr/include/pango-1.0/pango/pango-enum-types.h
 	<glib-object.h>
 	<pango/pango-version-macros.h>
 
@@ -6428,7 +6428,7 @@
 
 1774232689 /usr/include/gtk-3.0/gtk/gtk-autocleanups.h
 
-1792566050 /home/n00b/Projects/Nirvana2D/rc_defines.h
+1797577779 /home/n00b/Projects/Nirvana2D/rc_defines.h
 
 1750832044 /home/n00b/Projects/Nirvana2D/rc_utf8.h
 	<string>
@@ -6436,7 +6436,7 @@
 	<codecvt>
 	<locale>
 
-1792583095 source:/home/n00b/Projects/Nirvana2D/Nirvana_SpriteAnimation.cpp
+1797577779 source:/home/n00b/Projects/Nirvana2D/Nirvana_SpriteAnimation.cpp
 	"Nirvana_SpriteAnimation.h"
 	<wx/display.h>
 	<irrlicht.h>
@@ -6476,7 +6476,7 @@
 	"wx/string.h"
 	"wx/filefn.h"
 
-1763804763 /home/n00b/Projects/Nirvana2D/Nirvana_Project.h
+1797629305 /home/n00b/Projects/Nirvana2D/Nirvana_Project.h
 	<wx/wx.h>
 	<wx/filename.h>
 	<vector>
@@ -6484,12 +6484,14 @@
 	"NirvanaEngine_Structs.h"
 	"rc_defines.h"
 
-1792717743 /home/n00b/Projects/Nirvana2D/NirvanaEngine_Structs.h
+1797648056 /home/n00b/Projects/Nirvana2D/NirvanaEngine_Structs.h
+	<wx/wx.h>
+	<string>
 	<irrlicht.h>
 	<vector>
 	"rc_defines.h"
 
-1771983970 source:/home/n00b/Projects/Nirvana2D/Nirvana_Project.cpp
+1797637978 source:/home/n00b/Projects/Nirvana2D/Nirvana_Project.cpp
 	"Nirvana_Project.h"
 	<wx/wx.h>
 	<wx/filename.h>
@@ -6504,7 +6506,7 @@
 	"Nirvana_Project.h"
 	"rc_defines.h"
 
-1792583292 source:/home/n00b/Projects/Nirvana2D/Nirvana_TileAnimation.cpp
+1797577779 source:/home/n00b/Projects/Nirvana2D/Nirvana_TileAnimation.cpp
 	"Nirvana_TileAnimation.h"
 	<wx/display.h>
 	<irrlicht.h>
@@ -6518,7 +6520,7 @@
 	"Nirvana_Project.h"
 	<wx/arrstr.h>
 
-1792772527 source:/home/n00b/Projects/Nirvana2D/Nirvana_MapEditor.cpp
+1797577779 source:/home/n00b/Projects/Nirvana2D/Nirvana_MapEditor.cpp
 	"Nirvana_MapEditor.h"
 	<wx/display.h>
 	<irrlicht.h>
@@ -6537,7 +6539,7 @@
 	"NirvanaBase.h"
 	"Nirvana_Project.h"
 
-1792772269 source:/home/n00b/Projects/Nirvana2D/Project_Controls.cpp
+1797644955 source:/home/n00b/Projects/Nirvana2D/Project_Controls.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
@@ -6658,7 +6660,7 @@
 	"NirvanaBase.h"
 	"Nirvana_Project.h"
 
-1792456102 source:/home/n00b/Projects/Nirvana2D/Project_Sprite_Tools.cpp
+1797636640 source:/home/n00b/Projects/Nirvana2D/Project_Sprite_Tools.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
@@ -6675,7 +6677,7 @@
 1750832044 /home/n00b/Projects/Nirvana2D/NirvanaEditor_DeleteSprite_Dialog.h
 	"NirvanaBase.h"
 
-1792550518 source:/home/n00b/Projects/Nirvana2D/Project_Shape_Tools.cpp
+1797577779 source:/home/n00b/Projects/Nirvana2D/Project_Shape_Tools.cpp
 	"NirvanaEditor_MainFrame.h"
 	<wx/stdpaths.h>
 	<wx/dir.h>
@@ -6865,6 +6867,12 @@
 1769256592 /usr/include/harfbuzz/hb-script-list.h
 	"hb-common.h"
 
-1792568228 source:/home/n00b/Projects/Nirvana2D/Nirvana_Stage_Undo_Redo.cpp
+1797647110 source:/home/n00b/Projects/Nirvana2D/Nirvana_Stage_Undo_Redo.cpp
 	"NirvanaEditor_MainFrame.h"
+
+1797577779 source:/home/n00b/Projects/Nirvana2D/stage_action.cpp
+	"NirvanaEngine_Structs.h"
+	<irrlicht.h>
+	<vector>
+	"rc_defines.h"
 

@@ -98,6 +98,7 @@
 		<Unit filename="rc_gfx.h" />
 		<Unit filename="rc_gfx_core.h" />
 		<Unit filename="rc_utf8.h" />
+		<Unit filename="stage_action.cpp" />
 		<Unit filename="wxIrrlicht.cpp" />
 		<Unit filename="wxIrrlicht.h" />
 		<Extensions />

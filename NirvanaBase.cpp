@@ -608,6 +608,45 @@ Nirvana_MainFrame::Nirvana_MainFrame( wxWindow* parent, wxWindowID id, const wxS
 
 	bSizer198->Add( bSizer19811, 0, wxEXPAND, 1 );
 
+	m_staticline12 = new wxStaticLine( m_panel63, wxID_ANY, wxDefaultPosition, wxDefaultSize, wxLI_HORIZONTAL );
+	bSizer198->Add( m_staticline12, 0, wxEXPAND | wxALL, 5 );
+
+	wxBoxSizer* bSizer217;
+	bSizer217 = new wxBoxSizer( wxHORIZONTAL );
+
+	m_staticText123 = new wxStaticText( m_panel63, wxID_ANY, _("Gravity  X:"), wxDefaultPosition, wxDefaultSize, 0 );
+	m_staticText123->Wrap( -1 );
+	m_staticText123->SetForegroundColour( wxSystemSettings::GetColour( wxSYS_COLOUR_WINDOWTEXT ) );
+
+	bSizer217->Add( m_staticText123, 1, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
+
+	m_layerSettings_gravityX_spinCtrlDouble = new wxSpinCtrlDouble( m_panel63, wxID_ANY, wxEmptyString, wxDefaultPosition, wxDefaultSize, wxSP_ARROW_KEYS, -100000, 100000, 0, 0.1 );
+	m_layerSettings_gravityX_spinCtrlDouble->SetDigits( 2 );
+	m_layerSettings_gravityX_spinCtrlDouble->SetForegroundColour( wxSystemSettings::GetColour( wxSYS_COLOUR_WINDOWTEXT ) );
+
+	bSizer217->Add( m_layerSettings_gravityX_spinCtrlDouble, 2, wxALL, 5 );
+
+
+	bSizer198->Add( bSizer217, 0, wxEXPAND, 1 );
+
+	wxBoxSizer* bSizer2171;
+	bSizer2171 = new wxBoxSizer( wxHORIZONTAL );
+
+	m_staticText1231 = new wxStaticText( m_panel63, wxID_ANY, _("Gravity  Y:"), wxDefaultPosition, wxDefaultSize, 0 );
+	m_staticText1231->Wrap( -1 );
+	m_staticText1231->SetForegroundColour( wxSystemSettings::GetColour( wxSYS_COLOUR_WINDOWTEXT ) );
+
+	bSizer2171->Add( m_staticText1231, 1, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
+
+	m_layerSettings_gravityY_spinCtrlDouble = new wxSpinCtrlDouble( m_panel63, wxID_ANY, wxEmptyString, wxDefaultPosition, wxDefaultSize, wxSP_ARROW_KEYS, -100000, 100000, 0, 0.1 );
+	m_layerSettings_gravityY_spinCtrlDouble->SetDigits( 2 );
+	m_layerSettings_gravityY_spinCtrlDouble->SetForegroundColour( wxSystemSettings::GetColour( wxSYS_COLOUR_WINDOWTEXT ) );
+
+	bSizer2171->Add( m_layerSettings_gravityY_spinCtrlDouble, 2, wxALL, 5 );
+
+
+	bSizer198->Add( bSizer2171, 1, wxEXPAND, 5 );
+
 
 	m_panel63->SetSizer( bSizer198 );
 	m_panel63->Layout();
@@ -956,7 +995,7 @@ Nirvana_MainFrame::Nirvana_MainFrame( wxWindow* parent, wxWindowID id, const wxS
 	m_mapEdit_tile_panel->SetSizer( bSizer16 );
 	m_mapEdit_tile_panel->Layout();
 	bSizer16->Fit( m_mapEdit_tile_panel );
-	m_mapEdit_layerObjectTools_auinotebook->AddPage( m_mapEdit_tile_panel, _("Tiles"), false, wxNullBitmap );
+	m_mapEdit_layerObjectTools_auinotebook->AddPage( m_mapEdit_tile_panel, _("Tiles"), true, wxNullBitmap );
 	m_mapEdit_sprite_panel = new wxPanel( m_mapEdit_layerObjectTools_auinotebook, wxID_ANY, wxDefaultPosition, wxDefaultSize, wxTAB_TRAVERSAL );
 	wxBoxSizer* bSizer18;
 	bSizer18 = new wxBoxSizer( wxVERTICAL );
@@ -1017,6 +1056,12 @@ Nirvana_MainFrame::Nirvana_MainFrame( wxWindow* parent, wxWindowID id, const wxS
 	m_propertyGridItem13 = m_mapEdit_sprite_propertyGrid->Append( new wxPropertyCategory( _("Render Settings") ) );
 	m_propertyGridItem14 = m_mapEdit_sprite_propertyGrid->Append( new wxUIntProperty( _("Alpha"), wxT("alpha") ) );
 	m_propertyGridItem15 = m_mapEdit_sprite_propertyGrid->Append( new wxBoolProperty( _("Visible"), wxT("visible") ) );
+	m_propertyGridItem16 = m_mapEdit_sprite_propertyGrid->Append( new wxPropertyCategory( _("Physical Properties") ) );
+	m_propertyGridItem17 = m_mapEdit_sprite_propertyGrid->Append( new wxBoolProperty( _("Solid"), wxT("solid") ) );
+	m_propertyGridItem18 = m_mapEdit_sprite_propertyGrid->Append( new wxFloatProperty( _("Density"), wxT("density") ) );
+	m_propertyGridItem19 = m_mapEdit_sprite_propertyGrid->Append( new wxFloatProperty( _("Gravity Scale"), wxT("gravity_scale") ) );
+	m_propertyGridItem20 = m_mapEdit_sprite_propertyGrid->Append( new wxFloatProperty( _("Friction"), wxT("friction") ) );
+	m_propertyGridItem21 = m_mapEdit_sprite_propertyGrid->Append( new wxFloatProperty( _("Restitution"), wxT("restitution") ) );
 	bSizer21->Add( m_mapEdit_sprite_propertyGrid, 1, wxALL|wxEXPAND, 1 );
 
 
@@ -1029,7 +1074,7 @@ Nirvana_MainFrame::Nirvana_MainFrame( wxWindow* parent, wxWindowID id, const wxS
 	m_mapEdit_sprite_panel->SetSizer( bSizer18 );
 	m_mapEdit_sprite_panel->Layout();
 	bSizer18->Fit( m_mapEdit_sprite_panel );
-	m_mapEdit_layerObjectTools_auinotebook->AddPage( m_mapEdit_sprite_panel, _("Sprites"), true, wxNullBitmap );
+	m_mapEdit_layerObjectTools_auinotebook->AddPage( m_mapEdit_sprite_panel, _("Sprites"), false, wxNullBitmap );
 	m_mapEdit_collision_panel = new wxPanel( m_mapEdit_layerObjectTools_auinotebook, wxID_ANY, wxDefaultPosition, wxDefaultSize, wxTAB_TRAVERSAL );
 	wxBoxSizer* bSizer241;
 	bSizer241 = new wxBoxSizer( wxVERTICAL );
@@ -2209,6 +2254,8 @@ Nirvana_MainFrame::Nirvana_MainFrame( wxWindow* parent, wxWindowID id, const wxS
 	m_layerSettings_spriteSortBy_comboBox->Connect( wxEVT_COMMAND_COMBOBOX_SELECTED, wxCommandEventHandler( Nirvana_MainFrame::OnMapEdit_SpriteSortBy ), NULL, this );
 	m_layerSettings_spriteOrderBy_comboBox->Connect( wxEVT_COMMAND_COMBOBOX_SELECTED, wxCommandEventHandler( Nirvana_MainFrame::OnMapEdit_SpriteOrderBy ), NULL, this );
 	m_layerSettings_shapeData_comboBox->Connect( wxEVT_COMMAND_COMBOBOX_SELECTED, wxCommandEventHandler( Nirvana_MainFrame::OnMapEdit_SpriteShapeDataSetting ), NULL, this );
+	m_layerSettings_gravityX_spinCtrlDouble->Connect( wxEVT_COMMAND_SPINCTRLDOUBLE_UPDATED, wxSpinDoubleEventHandler( Nirvana_MainFrame::OnMapEdit_SpriteLayerGravityX ), NULL, this );
+	m_layerSettings_gravityY_spinCtrlDouble->Connect( wxEVT_COMMAND_SPINCTRLDOUBLE_UPDATED, wxSpinDoubleEventHandler( Nirvana_MainFrame::OnMapEdit_SpriteLayerGravityY ), NULL, this );
 	m_mapEdit_showShapes_checkBox->Connect( wxEVT_COMMAND_CHECKBOX_CLICKED, wxCommandEventHandler( Nirvana_MainFrame::OnMapEditSettings_ShowShapes_Checked ), NULL, this );
 	m_mapEdit_showGrid_checkBox->Connect( wxEVT_COMMAND_CHECKBOX_CLICKED, wxCommandEventHandler( Nirvana_MainFrame::OnMapEditSettings_ShowGrid_Checked ), NULL, this );
 	m_mapEdit_gridColor_colourPicker->Connect( wxEVT_COMMAND_COLOURPICKER_CHANGED, wxColourPickerEventHandler( Nirvana_MainFrame::OnMapEditSettings_GridColor_Change ), NULL, this );

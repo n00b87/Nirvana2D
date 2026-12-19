@@ -146,6 +146,11 @@ class Nirvana_MainFrame : public wxFrame
 		wxComboBox* m_layerSettings_spriteOrderBy_comboBox;
 		wxStaticText* m_staticText1161;
 		wxComboBox* m_layerSettings_shapeData_comboBox;
+		wxStaticLine* m_staticline12;
+		wxStaticText* m_staticText123;
+		wxSpinCtrlDouble* m_layerSettings_gravityX_spinCtrlDouble;
+		wxStaticText* m_staticText1231;
+		wxSpinCtrlDouble* m_layerSettings_gravityY_spinCtrlDouble;
 		wxScrolledWindow* m_scrolledWindow1;
 		wxPanel* m_panel57;
 		wxStaticText* m_staticText991;
@@ -224,6 +229,12 @@ class Nirvana_MainFrame : public wxFrame
 		wxPGProperty* m_propertyGridItem13;
 		wxPGProperty* m_propertyGridItem14;
 		wxPGProperty* m_propertyGridItem15;
+		wxPGProperty* m_propertyGridItem16;
+		wxPGProperty* m_propertyGridItem17;
+		wxPGProperty* m_propertyGridItem18;
+		wxPGProperty* m_propertyGridItem19;
+		wxPGProperty* m_propertyGridItem20;
+		wxPGProperty* m_propertyGridItem21;
 		wxPanel* m_mapEdit_collision_panel;
 		wxAuiToolBar* m_mapEdit_shapeTools_auiToolBar;
 		wxAuiToolBarItem* m_mapEdit_shapeToolbar_select_tool;
@@ -419,6 +430,8 @@ class Nirvana_MainFrame : public wxFrame
 		virtual void OnMapEdit_SpriteSortBy( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnMapEdit_SpriteOrderBy( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnMapEdit_SpriteShapeDataSetting( wxCommandEvent& event ) { event.Skip(); }
+		virtual void OnMapEdit_SpriteLayerGravityX( wxSpinDoubleEvent& event ) { event.Skip(); }
+		virtual void OnMapEdit_SpriteLayerGravityY( wxSpinDoubleEvent& event ) { event.Skip(); }
 		virtual void OnMapEditSettings_ShowShapes_Checked( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnMapEditSettings_ShowGrid_Checked( wxCommandEvent& event ) { event.Skip(); }
 		virtual void OnMapEditSettings_GridColor_Change( wxColourPickerEvent& event ) { event.Skip(); }
