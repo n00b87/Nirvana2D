@@ -80,6 +80,8 @@ class Nirvana_Project
 		void setLayerSpriteSortBy(int stage_index, int layer_index, int sortBy);
 		void setLayerSpriteSortOrder(int stage_index, int layer_index, int sortOrder);
 		void setLayerSpriteShapeDataSetting(int stage_index, int layer_index, int shapeDataSetting);
+		void setLayerSpriteGravitySetting(int stage_index, int layer_index, double x, double y);
+		irr::core::vector2df getLayerSpriteGravitySetting(int stage_index, int layer_index);
 
 		int createShape(int stage_index, int layer_index, int shape_type);
 		bool setShapeName(int stage_index, int layer_index, int shape_index, std::string shape_name);

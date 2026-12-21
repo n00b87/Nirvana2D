@@ -416,6 +416,12 @@ void NirvanaEditor_MainFrame::OnNirvanaClose( wxCloseEvent& event )
 }
 
 
+void NirvanaEditor_MainFrame::OnAbout( wxCommandEvent& event )
+{
+    wxMessageBox(_("Nirvana2D Game Editor for RCBasic\nVersion 4.14"));
+}
+
+
 void NirvanaEditor_MainFrame::addRecentProject()
 {
     for(int i = 0; i < recent_projects.size(); i++)
@@ -515,6 +521,9 @@ void NirvanaEditor_MainFrame::OnRecentProject( wxCommandEvent& event )
             break;
         }
     }
+
+    if(project)
+        m_statusBar1->SetStatusText(_("Current Project: ") + project->project_filename_obj.GetAbsolutePath());
 }
 
 void NirvanaEditor_MainFrame::setSharedControl()

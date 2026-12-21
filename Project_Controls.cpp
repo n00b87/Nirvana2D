@@ -384,6 +384,8 @@ void NirvanaEditor_MainFrame::OnNewProject( wxCommandEvent& event )
 		if(!template_tgt_path.Exists())
             wxCopyFile(template_path.GetAbsolutePath(), template_tgt_path.GetAbsolutePath());
 	}
+
+	m_statusBar1->SetStatusText(_("Current Project: ") + project->project_filename_obj.GetAbsolutePath());
 }
 
 
@@ -562,6 +564,8 @@ void NirvanaEditor_MainFrame::OnOpenProject( wxCommandEvent& event )
 	this->SetTitle(wxString(project->project_name) + _(" - Nirvana2D"));
 
 	addRecentProject();
+
+	m_statusBar1->SetStatusText(_("Current Project: ") + project->project_filename_obj.GetAbsolutePath());
 
 	return;
 }
@@ -845,6 +849,9 @@ void NirvanaEditor_MainFrame::OnSaveProject( wxCommandEvent& event )
                     stage_file.Write(_("sprite_order=") + (project->stages[i].layers[layer_index].spriteSortOrder == SPRITE_LAYER_ORDER_DESCENDING ? _("DESCENDING") : _("ASCENDING")) + _(" "));
 
                     stage_file.Write(_("sprite_shape_data=") + (project->stages[i].layers[layer_index].spriteShapeDataSetting == SPRITE_LAYER_SHAPE_DATA_GENERATE ? _("GENERATE") : _("EXPORT_DATA_ONLY")) + _(" "));
+
+                    stage_file.Write(_("gravity=") + wxString::FromDouble((double)project->stages[i].layers[layer_index].gravity.X) + _(",") +
+                                                     wxString::FromDouble((double)project->stages[i].layers[layer_index].gravity.Y) + _(" "));
 				}
 
 				stage_file.Write(_("visible=") + ( project->stages[i].layers[layer_index].visible ? _("TRUE") : _("FALSE") ) + _(";\n"));
@@ -898,7 +905,14 @@ void NirvanaEditor_MainFrame::OnSaveProject( wxCommandEvent& event )
 
 						stage_file.Write(_("animation=\"") + wxString(project->stages[i].layers[layer_index].layer_sprites[sprite_index].animation_name) + _("\" "));
 
-						stage_file.Write(_("visible=") + (project->stages[i].layers[layer_index].layer_sprites[sprite_index].visible ? _("TRUE") : _("FALSE")) + _(";\n"));
+						stage_file.Write(_("visible=") + (project->stages[i].layers[layer_index].layer_sprites[sprite_index].visible ? _("TRUE") : _("FALSE")) + _(" "));
+
+						stage_file.Write(_("solid=") + (project->stages[i].layers[layer_index].layer_sprites[sprite_index].visible ? _("TRUE") : _("FALSE")) + _(" "));
+						stage_file.Write(_("density=") + wxString::FromDouble((double)(project->stages[i].layers[layer_index].layer_sprites[sprite_index].density)) + _(" "));
+						stage_file.Write(_("friction=") + wxString::FromDouble((double)(project->stages[i].layers[layer_index].layer_sprites[sprite_index].friction)) + _(" "));
+						stage_file.Write(_("gravity_scale=") + wxString::FromDouble((double)(project->stages[i].layers[layer_index].layer_sprites[sprite_index].gravity_scale)) + _(" "));
+						stage_file.Write(_("restitution=") + wxString::FromDouble((double)(project->stages[i].layers[layer_index].layer_sprites[sprite_index].restitution)) + _(" "));
+						stage_file.Write(_(" ;\n"));
 					}
 
 					//shapes
@@ -1822,6 +1836,8 @@ bool NirvanaEditor_MainFrame::generateStages()
 
 
 				fn_str += _("\tCanvas(Nirvana_Stage_Layers[") + layer_list_index_str + _("].Ref_Canvas)\n");
+				fn_str += _("\tSetGravity2D(") + wxString::FromDouble((double)project->stages[stage_index].layers[layer_index].gravity.X) + _(", ") + wxString::FromDouble((double)project->stages[stage_index].layers[layer_index].gravity.Y) + _(")\n\n");
+
 				fn_str += _("\tNirvana_Stage_Layers[") + layer_list_index_str + _("].Layer_Sprite_Count = ") + wxString::Format(_("%i"), (int)project->stages[stage_index].layers[layer_index].layer_sprites.size()) + _("\n");
 				fn_str += _("\tNirvana_Stage_Layers[") + layer_list_index_str + _("].Layer_Shape_Count = ") + wxString::Format(_("%i"), (int)project->stages[stage_index].layers[layer_index].layer_shapes.size()) + _("\n");
 				fn_str += _("\n");
@@ -1964,6 +1980,20 @@ bool NirvanaEditor_MainFrame::generateStages()
 					fn_str +=_("\t\'Render Settings\n");
 					fn_str += _("\tSetSpriteAlpha(") + spr_id_str + _(", ") + wxString::Format(_("%i"), (int)project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].alpha) + _(")\n");
 					fn_str += _("\tSetSpriteVisible(") + spr_id_str + _(", ") + (project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].visible ? _("TRUE") : _("FALSE")) + _(")\n");
+                    fn_str += _("\n");
+
+                    fn_str +=_("\t\'Physical Properties\n");
+
+                    wxString density_str = wxString::FromDouble((double)project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].density);
+                    wxString friction_str = wxString::FromDouble((double)project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].friction);
+                    wxString rest_str = wxString::FromDouble((double)project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].restitution);
+                    wxString g_scale_str = wxString::FromDouble((double)project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].gravity_scale);
+
+                    fn_str += _("\tSetSpriteSolid(") + collision_spr_id + _(", ") + (project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].solid ? _("TRUE") : _("FALSE")) + _(")\n");
+					fn_str += _("\tSetSpriteDensity(") + collision_spr_id + _(", ") + density_str + _(")\n");
+					fn_str += _("\tSetSpriteFriction(") + collision_spr_id + _(", ") + friction_str + _(")\n");
+					fn_str += _("\tSetSpriteRestitution(") + collision_spr_id + _(", ") + rest_str + _(")\n");
+					fn_str += _("\tSetSpriteGravityScale(") + collision_spr_id + _(", ") + g_scale_str + _(")\n");
 
 					fn_str += _("\n");
 
@@ -2320,6 +2350,8 @@ bool NirvanaEditor_MainFrame::generateStages()
 
 			}
 
+			fn_str += _("\tSetCanvasVisible(Nirvana_Stage_Layers[") + layer_list_index_str + _("].Ref_Canvas, Nirvana_Stage_Layers[") + layer_list_index_str + _("].Visible)") + _("\n");
+			fn_str += _("\tSetCanvasAlpha(Nirvana_Stage_Layers[") + layer_list_index_str + _("].Ref_Canvas, Nirvana_Stage_Layers[") + layer_list_index_str + _("].Alpha)") + _("\n");
 			fn_str += _("\n");
 		}
 
@@ -3326,6 +3358,8 @@ void NirvanaEditor_MainFrame::OnLayerCheckListSelect( wxCommandEvent& event )
 			m_layerSettings_spriteSortBy_comboBox->SetSelection(project->getLayerSpriteSortBy(stage_index, layer_index));
 			m_layerSettings_spriteOrderBy_comboBox->SetSelection(project->getLayerSpriteSortOrder(stage_index, layer_index));
 			m_layerSettings_shapeData_comboBox->SetSelection(project->getLayerSpriteShapeDataSetting(stage_index, layer_index));
+			m_layerSettings_gravityX_spinCtrlDouble->SetValue(project->getLayerSpriteGravitySetting(stage_index, layer_index).X);
+			m_layerSettings_gravityY_spinCtrlDouble->SetValue(project->getLayerSpriteGravitySetting(stage_index, layer_index).Y);
 		}
 		break;
 
@@ -4058,4 +4092,49 @@ void NirvanaEditor_MainFrame::OnMapEdit_SpriteShapeDataSetting( wxCommandEvent& 
 	int shapeDataSetting = m_layerSettings_shapeData_comboBox->GetSelection();
 	project->setLayerSpriteShapeDataSetting(stage_index, layer_index, shapeDataSetting);
 
+}
+
+
+void NirvanaEditor_MainFrame::OnMapEdit_SpriteLayerGravityX( wxSpinDoubleEvent& event )
+{
+    if(!editor_init)
+		return;
+
+	if(!project)
+		return;
+
+	int stage_index = map_editor->getSelectedStage();
+	if(stage_index < 0 || stage_index >= project->getStageCount())
+		return;
+
+	int layer_index = m_layerVisible_checkList->GetSelection();
+
+	if(layer_index < 0 || layer_index >= project->getStageNumLayers(stage_index))
+		return;
+
+    irr::core::vector2df gravity = project->getLayerSpriteGravitySetting(stage_index, layer_index);
+    gravity.X = event.GetValue();
+    project->setLayerSpriteGravitySetting(stage_index, layer_index, gravity.X, gravity.Y);
+}
+
+void NirvanaEditor_MainFrame::OnMapEdit_SpriteLayerGravityY( wxSpinDoubleEvent& event )
+{
+    if(!editor_init)
+		return;
+
+	if(!project)
+		return;
+
+	int stage_index = map_editor->getSelectedStage();
+	if(stage_index < 0 || stage_index >= project->getStageCount())
+		return;
+
+	int layer_index = m_layerVisible_checkList->GetSelection();
+
+	if(layer_index < 0 || layer_index >= project->getStageNumLayers(stage_index))
+		return;
+
+    irr::core::vector2df gravity = project->getLayerSpriteGravitySetting(stage_index, layer_index);
+    gravity.Y = event.GetValue();
+    project->setLayerSpriteGravitySetting(stage_index, layer_index, gravity.X, gravity.Y);
 }

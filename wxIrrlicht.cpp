@@ -9400,6 +9400,7 @@ void wxIrrlicht::StageSheet_MoveSpriteUpdate()
 					action_sprite.old_scale_y = sprite[sprite_index].scale.Y;
 					action_sprite.sprite_id = sprite_index;
 					action_sprite.old_visible = sprite[sprite_index].visible;
+					action_sprite.project_layer_sprite_index = ((sprite[sprite_index].layer_sprite_index >= 0 && sprite[sprite_index].layer_sprite_index < project->stages[selected_stage].layers[selected_layer].layer_sprites.size()) ? sprite[sprite_index].layer_sprite_index : 0);
 
 					current_action.sprite.push_back(action_sprite);
 				}
@@ -9613,6 +9614,7 @@ void wxIrrlicht::StageSheet_RotateSpriteUpdate()
                     action_sprite.old_scale_y = sprite[sprite_index].scale.Y;
                     action_sprite.sprite_id = sprite_index;
                     action_sprite.old_visible = sprite[sprite_index].visible;
+                    action_sprite.project_layer_sprite_index = ((sprite[sprite_index].layer_sprite_index >= 0 && sprite[sprite_index].layer_sprite_index < project->stages[selected_stage].layers[selected_layer].layer_sprites.size()) ? sprite[sprite_index].layer_sprite_index : 0);
 
                     current_action.sprite.push_back(action_sprite);
 				}
@@ -9779,6 +9781,7 @@ void wxIrrlicht::StageSheet_ScaleSpriteUpdate()
                     action_sprite.old_scale_y = sprite[sprite_index].scale.Y;
                     action_sprite.sprite_id = sprite_index;
                     action_sprite.old_visible = sprite[sprite_index].visible;
+                    action_sprite.project_layer_sprite_index = ((sprite[sprite_index].layer_sprite_index >= 0 && sprite[sprite_index].layer_sprite_index < project->stages[selected_stage].layers[selected_layer].layer_sprites.size()) ? sprite[sprite_index].layer_sprite_index : 0);
 
                     current_action.sprite.push_back(action_sprite);
 				}

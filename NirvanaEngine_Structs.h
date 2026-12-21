@@ -320,6 +320,12 @@ struct Nirvana_Map_Sprite
 	bool visible = true;
 	int body_type = SPRITE_TYPE_DYNAMIC;
 	std::string animation_name = "SPRITE_BASE_ANIMATION";
+
+	bool solid = false;
+    float density = 1;
+    float gravity_scale = 1;
+    float friction = 0.2;
+    float restitution = 0;
 };
 
 struct Nirvana_Map_TileMap
@@ -384,6 +390,8 @@ struct Nirvana_Map_Layer
 	int spriteSortBy = 0;
 	int spriteSortOrder = 0;
 	int spriteShapeDataSetting = 0;
+
+	irr::core::vector2df gravity;
 
 	int ref_canvas = -1;
 };
@@ -473,6 +481,8 @@ struct nirvana_stageAction_sprite
 
     int project_shape_index;
 
+    int project_layer_sprite_index;
+
     int layer_ts_index;
 
     tileSprite_obj t_sprite;
@@ -503,6 +513,12 @@ struct nirvana_stageAction_sprite
 
 	bool old_visible = true;
 	bool visible = true;
+
+    bool solid = false;
+    float density = 1;
+    float gravity_scale = 1;
+    float friction = 0;
+    float restitution = 0;
 
 	int old_body_type = SPRITE_TYPE_DYNAMIC;
 	int body_type = SPRITE_TYPE_DYNAMIC;

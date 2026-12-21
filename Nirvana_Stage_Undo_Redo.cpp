@@ -294,6 +294,12 @@ void NirvanaEditor_MainFrame::stage_action_createSprite(nirvana_stageAction* n_a
 
         int body_type = n_action->sprite[i].body_type;
 
+        bool solid = n_action->sprite[i].solid;
+        float density = n_action->sprite[i].density;
+        float gravity_scale = n_action->sprite[i].gravity_scale;
+        float friction = n_action->sprite[i].friction;
+        float restitution = n_action->sprite[i].restitution;
+
         map_view->setSpriteRotation(sprite_id, angle);
         map_view->setSpriteScale(sprite_id, scale_x, scale_y);
         map_view->setSpriteAlpha(sprite_id, alpha);
@@ -319,6 +325,12 @@ void NirvanaEditor_MainFrame::stage_action_createSprite(nirvana_stageAction* n_a
         project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].visible = visible;
         project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].body_type = body_type;
         project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].animation_name = n_action->sprite[i].animation_name;
+
+        project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].solid = solid;
+        project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].density = density;
+        project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].friction = friction;
+        project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].gravity_scale = gravity_scale;
+        project->stages[stage_index].layers[layer_index].layer_sprites[sprite_index].restitution = restitution;
 
         if(map_editor->getSelectedLayer() == layer_index)
         {
@@ -498,7 +510,28 @@ void NirvanaEditor_MainFrame::stage_action_transformSprite(nirvana_stageAction* 
         map_view->setSpriteRotation(sprite_id, angle);
 
         map_view->setSpriteScale(sprite_id, scale_x, scale_y);
+
+        int project_layer_index = n_action->sprite[i].project_layer_sprite_index;
+
+        if(project_layer_index >= 0 && project_layer_index < project->stages[stage_index].layers[layer_index].layer_sprites.size())
+        {
+            if(n_action->sprite[i].layer_sprite_unique_id == project->stages[stage_index].layers[layer_index].layer_sprites[project_layer_index].layer_sprite_unique_id)
+            {
+                project->stages[stage_index].layers[layer_index].layer_sprites[project_layer_index].position.set(pos_x, pos_y);
+                project->stages[stage_index].layers[layer_index].layer_sprites[project_layer_index].angle = (irr::f32)angle;
+                project->stages[stage_index].layers[layer_index].layer_sprites[project_layer_index].scale.set((irr::f32)scale_x, (irr::f32)scale_y);
+            }
+        }
     }
+
+
+    if(project->getLayerType(stage_index, layer_index)==LAYER_TYPE_SPRITE)
+	{
+		if(map_editor->getMapViewControl()->mapEdit_selectSpriteTool_selection.size()==1)
+		{
+			map_editor->getMapViewControl()->map_sprite_selection_changed = true;
+		}
+	}
 }
 
 
@@ -875,7 +908,7 @@ void NirvanaEditor_MainFrame::stage_action_setBackground(nirvana_stageAction* n_
     {
         if(n_action->bkg.old_bkg.render_setting >= 0 && n_action->bkg.old_bkg.render_setting < 4)
         {
-            std::cout << "bKG Setting: " << n_action->bkg.old_bkg.render_setting << std::endl;
+            std::cout << "BKG Setting: " << n_action->bkg.old_bkg.render_setting << std::endl;
             m_mapEdit_canvasRenderSetting_comboBox->SetSelection(n_action->bkg.old_bkg.render_setting);
         }
 
